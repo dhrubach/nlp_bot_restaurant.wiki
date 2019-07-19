@@ -1,7 +1,7 @@
 ## Actions
   1. send email
-  2. custom action - restart
-  3. handle budget inside restaurant search
+  2. ~~custom action - restart~~
+  3. ~~handle budget inside restaurant search~~
   4. override action_default_fallback
 
 ## Stories
