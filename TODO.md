@@ -41,7 +41,7 @@
   10. no greet - location - out of scope - retry - end
   11. no greet - location - invalid - retry - location - cuisine - budget - email - out of scope - end
   12. greet - location - invalid - retry - out of scope - end
-  13. no greet - location - cuisine - budget - email - out of scope
+  13. no greet - location - cuisine - budget - email - out of scope - end
 
 ### Templates
   1. handle title and payload
